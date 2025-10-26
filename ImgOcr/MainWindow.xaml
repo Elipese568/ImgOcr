@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="ImgOcr.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:ImgOcr"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Title="ImgOcr">
+    <Grid ColumnSpacing="8" Padding="40,36">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="128"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid Grid.Column="0" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" BorderThickness="1" CornerRadius="8">
+            <Image x:Name="ImagePresent" HorizontalAlignment="Stretch" VerticalAlignment="Stretch"/>
+        </Grid>
+        
+        <StackPanel Grid.Column="1" Spacing="8" VerticalAlignment="Center">
+            <Button x:Name="Picker" Click="Picker_Click" HorizontalAlignment="Stretch">Pick an image</Button>
+            <Button x:Name="Convert" Click="Convert_Click" Style="{ThemeResource AccentButtonStyle}" HorizontalAlignment="Stretch">Ocr delect</Button>
+        </StackPanel>
+        <TextBox x:Name="ResultTextBox" TextWrapping="Wrap" Grid.Column="2" HorizontalAlignment="Stretch" VerticalAlignment="Stretch"/>
+    </Grid>
+</Window>

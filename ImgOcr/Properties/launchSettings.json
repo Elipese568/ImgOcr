@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ImgOcr (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "ImgOcr (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
